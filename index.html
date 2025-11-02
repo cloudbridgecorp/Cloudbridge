@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CloudBridge | All Your Digital Needs</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{font-family:'Roboto',sans-serif;background:#f5f7fa;color:#333;line-height:1.6;}
+    a{text-decoration:none;color:inherit;}
+    header{background:linear-gradient(135deg,#1e90ff,#00bfff);color:#fff;text-align:center;padding:80px 20px;}
+    header h1{font-size:3rem;margin-bottom:15px;}
+    header p{font-size:1.3rem;}
+    nav{background:#1565c0;display:flex;justify-content:center;flex-wrap:wrap;padding:15px 0;}
+    nav a{color:#fff;font-weight:bold;margin:0 15px;transition:0.3s;}
+    nav a:hover{color:#ffd700;}
+    section{padding:60px 20px;max-width:1200px;margin:auto;}
+    .section-title{text-align:center;color:#1565c0;margin-bottom:40px;font-size:2rem;}
+    .hero{background:url('https://images.unsplash.com/photo-1581091215360-4e914f1d0662?auto=format&fit=crop&w=1350&q=80') center/cover no-repeat;padding:120px 20px;border-radius:12px;color:#fff;text-shadow:1px 1px 6px rgba(0,0,0,0.5);}
+    .hero button{margin-top:20px;padding:14px 35px;background:#ffd700;border:none;color:#1565c0;font-weight:bold;border-radius:6px;cursor:pointer;transition:0.3s;}
+    .hero button:hover{background:#e6c200;}
+    .services-container{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px;}
+    .service-item{background:#fff;padding:30px;border-radius:15px;box-shadow:0 8px 20px rgba(0,0,0,0.1);transition:0.3s;text-align:center;}
+    .service-item:hover{transform:translateY(-8px);}
+    .service-item img{width:80px;margin-bottom:15px;}
+    .service-item h3{color:#1e90ff;margin-bottom:10px;font-size:1.4rem;}
+    .service-item p{font-size:0.95rem;margin-bottom:15px;}
+    .service-item button{padding:10px 20px;background:#1e90ff;color:#fff;border:none;border-radius:6px;cursor:pointer;transition:0.3s;margin-bottom:5px;}
+    .service-item button:hover{background:#1565c0;}
+    .content-section p{max-width:900px;margin:auto;font-size:1rem;text-align:center;}
+    .testimonial{background:#fff;padding:30px;border-radius:15px;box-shadow:0 6px 20px rgba(0,0,0,0.1);margin-bottom:20px;text-align:center;}
+    .testimonial p{font-style:italic;margin-bottom:15px;}
+    .testimonial h4{color:#1565c0;}
+    .contact form{display:flex;flex-direction:column;max-width:500px;margin:auto;}
+    .contact input,.contact textarea{padding:14px;margin-bottom:15px;border-radius:8px;border:1px solid #ccc;font-size:1rem;}
+    .contact button{padding:14px;background:#1e90ff;color:#fff;border:none;border-radius:8px;cursor:pointer;font-size:1rem;transition:0.3s;}
+    .contact button:hover{background:#1565c0;}
+    footer{text-align:center;background:#1565c0;color:#fff;padding:25px;}
+    @media(max-width:768px){nav{flex-direction:column;}nav a{margin:10px 0;}}
+  </style>
+</head>
+<body>
+
+<header>
+  
+  <h1>
+    
+  <img src="images/cloudbridge.png" alt="CloudBridge Logo" id="logo"></h1>
+  
+  <p>All Your Digital Needs, One Platform</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#services">Services</a>
+  <a href="#about">About</a>
+  <a href="#blog">Blog</a>
+  <a href="#workshops">Workshops</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+  <h2>Welcome to CloudBridge</h2>
+  <p>Professional digital services, coaching, and AI tools to grow your business.</p>
+  <button onclick="window.location.href='#services'">Get Started</button>
+</section>
+
+<section class="services" id="services">
+  <h2 class="section-title">Our Services</h2>
+  <div class="services-container">
+    <div class="service-item">
+      <img src="https://img.icons8.com/ios-filled/100/1e90ff/laptop.png" alt="Virtual Assistance">
+      <h3>Virtual Assistance</h3>
+      <p>Streamline your daily tasks and projects with our professional assistants.</p>
+      <button onclick="window.open('https://calendly.com/your-calendly-link-va','_blank')">Book via Calendly</button>
+      <button onclick="window.open('https://www.paypal.com/paypalme/yourpaypallink','_blank')">Pay via PayPal</button>
+    </div>
+    <div class="service-item">
+      <img src="https://img.icons8.com/ios-filled/100/1e90ff/teacher.png" alt="Coaching">
+      <h3>Coaching & Tutoring</h3>
+      <p>Enhance your skills and knowledge with expert guidance online.</p>
+      <button onclick="window.open('https://calendly.com/your-calendly-link-coach','_blank')">Book via Calendly</button>
+      <button onclick="window.open('https://www.paypal.com/paypalme/yourpaypallink','_blank')">Pay via PayPal</button>
+    </div>
+    <div class="service-item">
+      <img src="https://img.icons8.com/ios-filled/100/1e90ff/combo-chart.png" alt="Digital Marketing">
+      <h3>Digital Marketing & AI Tools</h3>
+      <p>Grow your business with marketing services and AI automation.</p>
+      <button onclick="window.open('https://calendly.com/your-calendly-link-digital','_blank')">Book via Calendly</button>
+      <button onclick="window.open('https://www.paypal.com/paypalme/yourpaypallink','_blank')">Pay via PayPal</button>
+    </div>
+    <div class="service-item">
+      <img src="https://img.icons8.com/ios-filled/100/1e90ff/pencil.png" alt="Content Creation">
+      <h3>Content Creation</h3>
+      <p>Professional writing, design, and video services to elevate your brand.</p>
+      <button onclick="window.open('https://calendly.com/your-calendly-link-content','_blank')">Book via Calendly</button>
+      <button onclick="window.open('https://www.paypal.com/paypalme/yourpaypallink','_blank')">Pay via PayPal</button>
+    </div>
+  </div>
+</section>
+
+<section class="about content-section" id="about">
+  <h2 class="section-title">About CloudBridge</h2>
+  <p>CloudBridge connects clients to professional digital services, coaching, and AI tools, empowering businesses and individuals to succeed online.</p>
+</section>
+
+<section class="blog content-section" id="blog">
+  <h2 class="section-title">Blog / Resources</h2>
+  <p>Explore tutorials, tips, and AI guides to improve your skills and grow your business.</p>
+</section>
+
+<section class="workshops content-section" id="workshops">
+  <h2 class="section-title">Workshops & Webinars</h2>
+  <p>Join our interactive workshops and online webinars to learn, connect, and grow.</p>
+</section>
+
+<section class="testimonials" id="testimonials">
+  <h2 class="section-title">Client Testimonials</h2>
+  <div class="testimonial">
+    <p>"CloudBridge transformed my online business! Highly recommended."</p>
+    <h4>- Jane Doe</h4>
+  </div>
+  <div class="testimonial">
+    <p>"The coaching and AI tools helped me grow my skills faster than ever."</p>
+    <h4>- John Smith</h4>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2 class="section-title">Contact Us</h2>
+  <form action="https://formspree.io/f/manlajje" method="POST">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="_replyto" placeholder="Your Email" required>
+    <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>&copy; 2025 CloudBridge. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
